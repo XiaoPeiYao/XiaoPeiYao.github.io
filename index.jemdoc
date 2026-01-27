@@ -15,17 +15,22 @@ I am a Ph.D. student in the Computer Science and Engineering Department at UB, s
 
 == Research
 My research interests include 
-- Multi-objective optimization
-- Federated learning
-- Bilevel Optimization  
+- *Generative AI*: LLM post-training (RLHF), Token pruning in VLMs
+- *Optimization*: Multi-objective optimization, Bilevel optimization, and their applications in LLMs
+- *Machine learning*: AI4Science, Federated learning
+
 
 [https://scholar.google.com/citations?hl=en&user=_gf0LboAAAAJ Find out more].
 == Recent Publications 
 - [https://arxiv.org/pdf/2312.03807.pdf Scalable Bilevel Loss Balancing for Multi-Task Learning] \n
 *Peiyao Xiao*, Chaosheng Dong, Shaofeng Zou, and Kaiyi Ji. arXiv:2502.08585.
-- [https://arxiv.org/pdf/2502.02748 ReGNet: Reciprocal Space-Aware Long-Range Modeling and
-Multi-Property Prediction for Crystals] \n
+- [https://arxiv.org/pdf/2502.02748 ReciNet: Reciprocal Space-Aware Long-Range Modeling for
+Crystalline Property Prediction] \n
 Jianan Nie, *Peiyao Xiao*, Kaiyi Ji, Peng Gao. arXiv: 2502.02748.
+- [https://arxiv.org/pdf/2405.16077? Theoretical study of conflict-avoidant multi-objective reinforcement learning] \n
+Yudan Wang, *Peiyao Xiao*, Hao Ban, Kaiyi Ji, Shaofeng Zou. IEEE Transactions on Information Theory
+- [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_gf0LboAAAAJ&citation_for_view=_gf0LboAAAAJ:WF5omc3nYNoC First-Order Federated Bilevel Learning]\n
+Yifan Yang, *Peiyao Xiao*, Shiqian Ma, Kaiyi Ji. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI) 2025
 - [https://arxiv.org/abs/2405.19440 MGDA Converges under Generalized Smoothness, Provably] \n
 Qi Zhang, *Peiyao Xiao*, Shaofeng Zoo, and Kaiyi Ji.  International Conference on Learning Representations (ICLR) 2025.
 - [https://arxiv.org/abs/2305.18409 Direction-oriented Multi-objective Learning: Simple and Provable Stochastic Algorithms] \n
