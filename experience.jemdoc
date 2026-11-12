@@ -1,12 +1,26 @@
-# jemdoc: menu{MENU}{experience.html}, nofooter  
-== Service
-I served as a reviewer  of:
-- ICLR 2024 AGI Workshop
-- Neurips 2024
-- ICLR 2025
-- AAAI 2025
-- AISTATS 2025
+# jemdoc: menu{MENU}{experience.html}, nofooter, addcss{academic.css}
+== Industry experience
 
-== Internship
-- Applied Scientist, Amazon
+- *Amazon Prime Video*, Applied Scientist Intern (May–August 2026), Sunnyvale, CA. Mentored by Juan Zha. Generative recommendation.
+- *Amazon.com Services LLC*, Applied Scientist Intern (May–August 2025; May–August 2024), Seattle, WA. Mentored by Dr. Chaosheng Dong. Multi-objective optimization for search and recommendation.
 
+== Honors and awards
+- NeurIPS Travel Award (2026)
+- ICML Gold Reviewer (2026)
+- UB Conference Award Funding (2025)
+- NeurIPS Spotlight Presentation (3% acceptance rate, 2023)
+- NeurIPS Travel Award (2023)
+- KAUST Innovation Scholarship (2021–2022)
+- Outstanding Graduate, SUSTech (2022)
+
+== Professional service
+Conference reviewer:
+- NeurIPS (2024–2026)
+- ICML (2024–2026)
+- ICLR (2024–2026)
+- AISTATS (2025–2026)
+- AAAI (2024–2026)
+
+Journal reviewer:
+- Transactions on Machine Learning Research (TMLR, 2026)
+- Neurocomputing (2025)

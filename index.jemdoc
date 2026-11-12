@@ -1,42 +1,38 @@
-# jemdoc: menu{MENU}{index.html}, nofooter  
-==Welcome to Peiyao Xiao's Homepage 
+# jemdoc: menu{MENU}{index.html}, nofooter, addcss{academic.css}
+== Peiyao Xiao
 
 ~~~
-{}{img_left}{bio.jpg}{alt text}{131}{160}{https://github.com/XiaoPeiyao/XiaoPeiyao.github.io/blob/main/bio.jpg}
-Peiyao Xiao\n
-PhD student at UB,\n [https://engineering.buffalo.edu/computer-science-engineering.html Computer Science and Engineering], \n[https://www.buffalo.edu University at Buffalo (UB)]\n
-Davis Hall, Buffalo, New York \n 
-Phone: \+1 716-910-1694 \n
-E-mail: /peiyaoxi/ \[@\] buffalo \[DOT\] edu
+{}{img_left}{bio.png}{Peiyao Xiao}{131}{197}{bio.png}
+*Peiyao Xiao*\n
+Ph.D. student, [https://engineering.buffalo.edu/computer-science-engineering.html Computer Science and Engineering]\n
+[https://www.buffalo.edu University at Buffalo, State University of New York]\n
+Buffalo, NY, USA\n
+E-mail: peiyaoxiao0 at gmail dot com\n
+[https://scholar.google.com/citations?user=_gf0LboAAAAJ&hl=en Google Scholar] | [https://www.linkedin.com/in/xiao-peiyao-915430266 LinkedIn]
 ~~~
 
 == About me
-I am a Ph.D. student in the Computer Science and Engineering Department at UB, supervised by [https://cse.buffalo.edu/~kaiyiji/ Prof. Kaiyi Ji]. I got the M.S. degree from King Abdullah University of Science and Technology (KAUST) in 2022. I received the B.S. degree from Southern University of Science and Technology (SUSTech). 
+I am a Ph.D. student in Computer Science and Engineering at the University at Buffalo, advised by [https://cse.buffalo.edu/~kaiyiji/ Prof. Kaiyi Ji], with an expected graduation date of July 2027. I received my M.S. from King Abdullah University of Science and Technology (KAUST) in December 2022 and my B.S. from Southern University of Science and Technology (SUSTech) in June 2021.
 
-== Research
-My research interests include 
-- *Generative AI*: LLM post-training (RLHF), Token pruning in VLMs
-- *Optimization*: Multi-objective optimization, Bilevel optimization, and their applications in LLMs
-- *Machine learning*: AI4Science, Federated learning
+My research spans optimization and generative AI, including multi-objective and bilevel optimization, multi-task learning, generative recommendation, visual token pruning in large vision-language models, and LLM post-training. I have interned as an Applied Scientist at Amazon in 2024 and 2025, and at Amazon Prime Video in 2026.
 
+== Research interests
+- *Optimization*: Multi-objective optimization, bilevel optimization, and multi-task learning.
+- *Generative AI*: Generative recommendation, visual token pruning in VLMs, and LLM post-training (RLHF).
+- *Additional areas*: Federated learning and AI4Science.
 
-[https://scholar.google.com/citations?hl=en&user=_gf0LboAAAAJ Find out more].
-== Recent Publications 
-- [https://arxiv.org/pdf/2312.03807.pdf Scalable Bilevel Loss Balancing for Multi-Task Learning] \n
-*Peiyao Xiao*, Chaosheng Dong, Shaofeng Zou, and Kaiyi Ji. arXiv:2502.08585.
-- [https://arxiv.org/pdf/2502.02748 ReciNet: Reciprocal Space-Aware Long-Range Modeling for
-Crystalline Property Prediction] \n
-Jianan Nie, *Peiyao Xiao*, Kaiyi Ji, Peng Gao. arXiv: 2502.02748.
-- [https://arxiv.org/pdf/2405.16077? Theoretical study of conflict-avoidant multi-objective reinforcement learning] \n
-Yudan Wang, *Peiyao Xiao*, Hao Ban, Kaiyi Ji, Shaofeng Zou. IEEE Transactions on Information Theory
-- [https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_gf0LboAAAAJ&citation_for_view=_gf0LboAAAAJ:WF5omc3nYNoC First-Order Federated Bilevel Learning]\n
-Yifan Yang, *Peiyao Xiao*, Shiqian Ma, Kaiyi Ji. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI) 2025
-- [https://arxiv.org/abs/2405.19440 MGDA Converges under Generalized Smoothness, Provably] \n
-Qi Zhang, *Peiyao Xiao*, Shaofeng Zoo, and Kaiyi Ji.  International Conference on Learning Representations (ICLR) 2025.
-- [https://arxiv.org/abs/2305.18409 Direction-oriented Multi-objective Learning: Simple and Provable Stochastic Algorithms] \n
-*Peiyao Xiao*, Hao Ban and Kaiyi Ji. Advances in Neural Information Processing Systems (NeurIPS) 2023.
-- [https://arxiv.org/abs/2305.19442 SimFBO: Towards Simple, Flexible and Communication-efficient Federated Bilevel Learning] \n
-Yifan Yang, *Peiyao Xiao* and Kaiyi Ji.  Advances in Neural Information Processing Systems (NeurIPS) 2023.  *(Spotlight, 3% Acceptance)*
+== Industry experience
+- *Amazon Prime Video*, Applied Scientist Intern, Sunnyvale, CA (May–August 2026). Mentored by Juan Zha; worked on generative recommendation.
+- *Amazon.com Services LLC*, Applied Scientist Intern, Seattle, WA (May–August 2025 and May–August 2024). Mentored by Dr. Chaosheng Dong; worked on multi-objective optimization for search and recommendation.
 
+== Recent publications
+- Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts \n
+J. Nie, *Peiyao Xiao*, K. Ji, and P. Gao. KDD 2027.
+- [https://eccv.ecva.net/virtual/2026/poster/5570 LDC-MTL: Balancing Multi-Task Learning through Scalable Loss Discrepancy Control] \n
+*Peiyao Xiao*, C. Dong, S. Zou, and K. Ji. ECCV 2026.
+- [https://arxiv.org/abs/2502.02748 ReciNet: Reciprocal Space-Aware Long-Range Modeling for Crystalline Property Prediction] \n
+J. Nie, *Peiyao Xiao* (equal contribution), K. Ji, and P. Gao. TMLR 2026.
+- [https://arxiv.org/abs/2602.14519 DeepMTL2R: A Library for Deep Multi-task Learning to Rank] \n
+C. Dong, *Peiyao Xiao*, Y. Wang, and K. Ji. arXiv:2602.14519, 2026.
 
-
+[publications.html Full publication list] | [https://scholar.google.com/citations?user=_gf0LboAAAAJ&hl=en Google Scholar]
