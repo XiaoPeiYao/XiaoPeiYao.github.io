@@ -16,6 +16,9 @@ I am a Ph.D. student in Computer Science and Engineering at the University at Bu
 
 My research spans optimization and generative AI, including multi-objective and bilevel optimization, multi-task learning, generative recommendation, visual token pruning in large vision-language models, and LLM post-training. I have interned as an Applied Scientist at Amazon in 2024 and 2025, and at Amazon Prime Video in 2026.
 
+== News
+- *November 2026*: Our collaborative online tutorial, [https://lnkd.in/gXjj9t33 Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications], is now available and will be presented at *NeurIPS 2026 in Sydney, Australia*. It connects MOO foundations with recent advances in efficiency, scalability, distributed and bilevel optimization, and emerging applications in modern machine learning. We will continue updating this living resource with new advances and research directions.
+
 == Research interests
 - *Optimization*: Multi-objective optimization, bilevel optimization, and multi-task learning.
 - *Generative AI*: Generative recommendation, visual token pruning in VLMs, and LLM post-training (RLHF).
