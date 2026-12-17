@@ -17,6 +17,7 @@ I am a Ph.D. student in Computer Science and Engineering at the University at Bu
 My research spans optimization and generative AI, including multi-objective and bilevel optimization, multi-task learning, generative recommendation, visual token pruning in large vision-language models, and LLM post-training. I have interned as an Applied Scientist at Amazon in 2024 and 2025, and at Amazon Prime Video in 2026.
 
 == News
+- *December 2026*: Two papers, [https://openreview.net/forum?id=Zinxc0GU6h Scale-aware Identifiers for Generative Recommendation] and [https://openreview.net/forum?id=sxS3n9ult2 DAPrune: Dual-Adaptive Pruning via Adaptive Ratio and Layer Selection for Large Vision Language Models], have been accepted to *ICLR 2027*!
 - *November 2026*: Our collaborative online tutorial, [https://lnkd.in/gXjj9t33 Multi-Objective Optimization for Modern Machine Learning: Foundations, Recent Advances, and Emerging Applications], is now available and will be presented at *NeurIPS 2026 in Sydney, Australia*. It connects MOO foundations with recent advances in efficiency, scalability, distributed and bilevel optimization, and emerging applications in modern machine learning. We will continue updating this living resource with new advances and research directions.
 
 == Research interests
@@ -29,7 +30,11 @@ My research spans optimization and generative AI, including multi-objective and 
 - *Amazon.com Services LLC*, Applied Scientist Intern, Seattle, WA (May–August 2025 and May–August 2024). Mentored by Dr. Chaosheng Dong; worked on multi-objective optimization for search and recommendation.
 
 == Recent publications
-- Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts \n
+- [https://openreview.net/forum?id=Zinxc0GU6h Scale-aware Identifiers for Generative Recommendation] \n
+*Peiyao Xiao*, J. Zha, Z. Li, H. Chen, C. Dong, X. Lu, K. Ji, and H. Zhang. ICLR 2027.
+- [https://openreview.net/forum?id=sxS3n9ult2 DAPrune: Dual-Adaptive Pruning via Adaptive Ratio and Layer Selection for Large Vision Language Models] \n
+*Peiyao Xiao*, A. Tiwari, C. Dong, S. Zou, and K. Ji. ICLR 2027.
+- [https://arxiv.org/pdf/2612.06549 Does Multi-Task Learning Work for Crystals? A Systematic Study and a Knowledge-Guided Mixture-of-Experts] \n
 J. Nie, *Peiyao Xiao*, K. Ji, and P. Gao. KDD 2027.
 - [https://eccv.ecva.net/virtual/2026/poster/5570 LDC-MTL: Balancing Multi-Task Learning through Scalable Loss Discrepancy Control] \n
 *Peiyao Xiao*, C. Dong, S. Zou, and K. Ji. ECCV 2026.
